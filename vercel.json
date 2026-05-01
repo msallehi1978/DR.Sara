@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/services", "dest": "/services.html" },
+    { "src": "/doctors",  "dest": "/doctors.html"  },
+    { "src": "/patients", "dest": "/patients.html" },
+    { "src": "/contact",  "dest": "/contact.html"  }
+  ]
+}
